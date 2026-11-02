@@ -73,8 +73,7 @@ table[width="800px"] {
 #page-footer,
 #qeel,
 #qeel-connectes24,
-#qeel_container,
-.PFIL {
+#qeel_container {
   border-image: url(https://zupimages.net/up/20/27/blfy.png) 15 round;
 }
 .bodyline,
@@ -133,7 +132,6 @@ label.label_suna {
 #qeel {
   padding-bottom: 20px;
 }
-#ktactPFIL,
 #pa_link div {
   padding-top: 8px;
   padding-bottom: 8px;
@@ -518,7 +516,6 @@ a.mainmenu:hover {
   top: -50px;
   margin-left: 0 !important;
 }
-.boxRPG div:first-of-type br,
 .cat-admin-frms .frm-bg-img,
 .gotoSBJ br:first-of-type,
 .gotoSBJ img,
@@ -587,15 +584,12 @@ a.mainmenu {
 }
 #pa_link a,
 #tlePOST,
-.abtPFIL div span,
-.boxRPG span,
 .btn_surveiller,
 .cat-admin-frms .lmsgFRM,
 .lmsgFRM,
 .mp_nav a,
 .mp_nav span,
 .nameLMBER,
-.namePFIL,
 .navPOST a,
 .nav_search .nav,
 .pa_lastpost_titre,
@@ -611,7 +605,6 @@ a.mainmenu {
 .tleCAT_titre,
 .tleFRM,
 .tleLMBER th,
-.tleRPG,
 h2.post-content,
 h3.post-content {
   text-transform: uppercase;
@@ -1437,7 +1430,6 @@ table[width="800px"] {
 .avSBJ,
 .boxSBJ,
 .imgSBJ,
-.ktactPFIL,
 .lmsgSBJ,
 .nameSBJ,
 .stsSBJ,
@@ -1853,9 +1845,7 @@ table[width="800px"] {
   color: #ababab;
   transition: color 0.3s;
 }
-#index-links a:hover,
-.adminPFIL div a,
-.adminPFIL div span {
+#index-links a:hover {
   color: #ccc;
 }
 .partenaire_container {
@@ -2021,7 +2011,6 @@ h3.post-content {
   background-color: #3a3832;
   padding: 5px 20px;
 }
-#avPFIL,
 .row2pa div {
   padding: 0;
 }
@@ -2167,12 +2156,6 @@ table.bodylinewidth {
 #imgLMBER:hover .stsLMBER,
 .pa_wrap .pa-fleche:hover {
   opacity: 1;
-}
-#abtPFIL,
-#adminPFIL,
-#avPFIL,
-.abtPFIL {
-  vertical-align: top;
 }
 .edition {
   font-size: 8px;
@@ -2498,21 +2481,9 @@ table.bodylinewidth {
   padding: 5px 0 !important;
   background: 0 0 !important;
 }
-#abtPFIL,
-#adminPFIL,
-#avPFIL,
-.abtPFIL,
-.abtPFIL .field_uneditable {
-  display: inline-block;
-}
 .btnLMBER img {
   max-height: 15px;
   filter: grayscale(1);
-}
-#field_id-20,
-#field_id-6,
-#field_id-8 {
-  margin-top: 25px;
 }
 .th_preview {
   background: url(https://zupimages.net/up/20/28/bo04.png) #2d3a58 !important;
@@ -2523,11 +2494,6 @@ table.bodylinewidth {
   margin-bottom: 5px !important;
   padding: 10px !important;
   text-transform: uppercase !important;
-}
-.PFIL,
-.boxRPG,
-.tleRPG {
-  font-family: Arial;
 }
 .mp_nav2,
 .navprofil {
@@ -2581,7 +2547,6 @@ h2.post-content {
 }
 .mp_nav a,
 .mp_nav span,
-.namePFIL div,
 .nav_search .nav,
 .search_wrap > tbody > tr:first-child > td > h1 {
   font-family: teko;
@@ -2641,109 +2606,6 @@ input {
   background: #0e1425;
   padding-top: 10px;
 }
-.PFIL {
-  background-image: url(https://zupimages.net/up/20/28/nvd6.png);
-  background-position: center bottom;
-  margin: auto;
-  width: 100%;
-  padding-bottom: 30px;
-  border-bottom: 15px solid transparent;
-}
-#abtPFIL,
-.abtPFIL {
-  margin-right: 10px;
-}
-.namePFIL {
-  background: url(https://zupimages.net/up/20/28/bo04.png) #242424;
-  margin-bottom: 10px;
-  padding: 10px;
-  text-align: left;
-}
-#abtPFIL {
-  width: 540px;
-}
-.abtPFIL {
-  background: #242d3b;
-  border: none !important;
-  color: #ccc;
-  font-size: 11px;
-  height: auto;
-  overflow: auto;
-  padding: 5px 10px 10px;
-  width: 295px;
-}
-.borderIIPFIL,
-.borderPFIL {
-  border-bottom: 1px solid #ccc;
-}
-.abtPFIL div {
-  padding: 3px 0 0;
-}
-.abtPFIL div span {
-  color: #ccc !important;
-}
-.borderPFIL {
-  padding: 0 0 5px !important;
-}
-#adminPFIL {
-  width: 235px;
-  height: 370px;
-  font-size: 11px;
-}
-.adminPFIL {
-  background: #3a3832;
-  color: #ccc;
-  height: 320px;
-  overflow: auto;
-  padding: 5px 10px 10px;
-}
-.adminPFIL div {
-  padding: 5px 0;
-}
-.borderIIPFIL {
-  padding: 0 0 4px !important;
-}
-#ktactPFIL {
-  background: #0d142d;
-  height: auto;
-  margin-top: 10px;
-  text-align: center;
-}
-.ktactPFIL img {
-  margin: 0 5px;
-  max-height: 20px;
-}
-#avPFIL {
-  width: 250px;
-  background: #1a1a1a;
-}
-.avPFIL {
-  width: 250px;
-  height: 320px;
-  overflow: hidden;
-}
-.avPFIL img {
-  min-width: 250px;
-}
-.tleRPG {
-  margin: 0 auto 10px;
-  width: 800px;
-  padding: 10px 0;
-  font-size: 12px;
-  text-align: center;
-  background: #242424;
-  color: #ccc;
-}
-.boxRPG {
-  margin: auto;
-  width: 780px;
-  padding: 10px;
-  background: #1a1a1a;
-}
-.boxRPG span {
-  font-size: 11px;
-  color: #ccc;
-}
 .ajax-profil_edit {
   position: absolute;
   z-index: 15;
@@ -2752,16 +2614,6 @@ input {
 }
 .ajax-profil_edit img {
   width: 7px;
-}
-.namePFIL div,
-.wrapPFIL {
-  width: 800px;
-  margin: auto;
-}
-.namePFIL div {
-  font-size: 20px;
-  line-height: 18px;
-  padding-top: 4px;
 }
 h2.post-content,
 h3.post-content,
@@ -2956,8 +2808,6 @@ h4.post-content {
   position: relative;
   left: -86px;
 }
-#abtPFIL,
-.boxRPG,
 .carnet_cadre,
 .news_cadre,
 .news_precisions,
@@ -2966,9 +2816,7 @@ h4.post-content {
 .prez_cadre,
 .prez_soustitre2,
 .prez_soustitre3,
-.prez_texte,
-.tleRPG,
-.wrapPFIL {
+.prez_texte {
   max-width: 100%;
   box-sizing: border-box;
 }
@@ -3434,29 +3282,6 @@ td:has(> table.forumline .module-title) > table.forumline {
   body {
     min-width: 0 !important;
   }
-}
-/* ------------------------------------------------------------------
-   PROFIL : le contenu (textes longs, images) ne peut plus élargir la page
-   ------------------------------------------------------------------ */
-.PFIL,
-.wrapPFIL,
-.boxRPG,
-.tleRPG {
-  box-sizing: border-box;
-  max-width: 100%;
-}
-.abtPFIL,
-.adminPFIL,
-.boxRPG,
-.namePFIL {
-  overflow-wrap: anywhere;
-}
-.abtPFIL img,
-.adminPFIL img,
-.boxRPG img,
-.PFIL iframe {
-  max-width: 100%;
-  height: auto;
 }
 /* ------------------------------------------------------------------
    BANNIÈRE : affichée à sa taille réelle (2515px)
@@ -3978,38 +3803,6 @@ table[width="800px"] {
   .postbody {
     overflow-wrap: anywhere;
   }
-  .namePFIL div,
-  .wrapPFIL {
-    width: 100%;
-  }
-  .wrapPFIL {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-  #avPFIL {
-    order: -1;
-    margin: 0 auto 10px;
-  }
-  #abtPFIL {
-    display: flex;
-    gap: 10px;
-    width: 100%;
-    margin: 0;
-  }
-  #abtPFIL .abtPFIL {
-    flex: 1 1 auto;
-    width: auto;
-    margin: 0;
-  }
-  #adminPFIL {
-    flex: 0 0 235px;
-    height: auto;
-  }
-  .adminPFIL {
-    height: auto;
-    max-height: 320px;
-  }
   .tleLMBER,
   .profilsign form {
     width: 100%;
@@ -4051,22 +3844,6 @@ table[width="800px"] {
   }
   .pa_context_titre {
     font-size: 17px;
-  }
-  #abtPFIL {
-    flex-direction: column;
-  }
-  #adminPFIL {
-    flex: 1 1 auto;
-    width: 100%;
-  }
-  .namePFIL div {
-    font-size: 18px;
-    text-align: center;
-  }
-  .boxRPG>div:first-child {
-    float: none !important;
-    text-align: center;
-    margin: 0 0 10px !important;
   }
 }
 /* ------------------------------------------------------------------
@@ -4643,5 +4420,254 @@ td.cellPOST {
   }
   .toolsPOST {
     text-align: center;
+  }
+}
+
+/* ======================================================================
+   PAGE PROFIL (template profile_view_body)
+   ----------------------------------------------------------------------
+   .PFIL         = la carte du profil
+     .sidePFIL   = colonne de gauche : avatar, pseudo, contacts, activité
+     .mainPFIL   = colonne de droite : champs du profil, commentaire du staff
+   .rpgPFIL      = la fiche RPG, sous la carte
+   Sous 800px de large, les colonnes s'empilent.
+   ====================================================================== */
+
+/* ---- La carte ---- */
+.PFIL {
+  display: flex;
+  align-items: stretch;
+  max-width: 1000px;
+  margin: 30px auto;
+  overflow: hidden;
+  background: #fbf9f5;
+  border-radius: 30px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  font-family: Lora;
+  color: #3a3832;
+}
+
+/* ---- Colonne de gauche ---- */
+.sidePFIL {
+  flex: 0 0 300px;
+  box-sizing: border-box;
+  padding: 40px 28px 35px;
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+  color: #efe7d5;
+  text-align: center;
+}
+.avPFIL {
+  width: 200px;
+  height: 400px;
+  margin: 0 auto 24px;
+  overflow: hidden;
+  border: 5px solid #efe7d5;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+.avPFIL img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.namePFIL {
+  font-size: 26px;
+  line-height: 1.25;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+.namePFIL,
+.namePFIL span,
+.namePFIL strong {
+  color: #efe7d5 !important;
+  font-weight: 400;
+}
+#ktactPFIL {
+  margin: 14px 0 0;
+}
+.ktactPFIL {
+  display: inline-block;
+  margin: 0 3px;
+}
+.ktactPFIL img {
+  max-height: 22px;
+  filter: grayscale(1);
+  opacity: 0.7;
+  transition: opacity 0.3s;
+}
+.ktactPFIL img:hover {
+  opacity: 1;
+}
+.adminPFIL {
+  margin-top: 26px;
+  text-align: left;
+}
+.lignePFIL {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(239, 231, 213, 0.2);
+  color: #d0cbc4;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.lignePFIL span {
+  color: #a99995;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.lignePFIL a {
+  color: #efe7d5;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+.lignePFIL a:hover {
+  color: #fff;
+}
+
+/* ---- Colonne de droite ---- */
+.mainPFIL {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 40px 50px 45px;
+}
+.tlePFIL {
+  margin: 0 0 22px;
+  padding-bottom: 10px;
+  background: linear-gradient(90deg, #93898f 0%, #a99995 40%, rgba(208, 203, 196, 0) 100%) left bottom / 100% 1.5px no-repeat;
+  font-size: 22px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+}
+.abtPFIL {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px 18px;
+}
+.champPFIL > div {
+  position: relative;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  background: #efe7d5;
+  border-radius: 15px;
+  font-size: 13px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.champPFIL .gen {
+  display: block;
+  margin-bottom: 4px;
+  color: #93898f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.champPFIL img,
+.champPFIL iframe {
+  max-width: 100%;
+  height: auto;
+}
+.commentPFIL {
+  margin-top: 35px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.commentPFIL-info {
+  margin-bottom: 10px;
+  color: #93898f;
+  font-size: 11px;
+  font-style: italic;
+}
+
+/* ---- Fiche RPG ---- */
+.rpgPFIL {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  overflow: hidden;
+  background: #fbf9f5;
+  border-radius: 30px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  font-family: Lora;
+  color: #3a3832;
+}
+.tleRPG {
+  padding: 14px 20px;
+  background: #3a3832;
+  color: #efe7d5;
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.boxRPG {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  padding: 30px 40px;
+}
+.imgRPG {
+  flex: 0 0 auto;
+}
+.imgRPG img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+.champsRPG {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.champRPG {
+  padding: 9px 0;
+  border-bottom: 1px solid #d0cbc4;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.champRPG span {
+  color: #93898f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---- Tablette et téléphone ---- */
+@media (max-width: 800px) {
+  .PFIL {
+    flex-direction: column;
+    margin: 20px auto;
+    border-radius: 20px;
+  }
+  .sidePFIL {
+    flex: 0 0 auto;
+    padding: 30px 22px;
+  }
+  .avPFIL {
+    width: 150px;
+    height: 300px;
+  }
+  .adminPFIL {
+    max-width: 360px;
+    margin: 22px auto 0;
+  }
+  .mainPFIL {
+    padding: 30px 22px;
+  }
+  .tlePFIL {
+    font-size: 18px;
+    letter-spacing: 3px;
+  }
+  .rpgPFIL {
+    border-radius: 20px;
+  }
+  .boxRPG {
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 22px;
+  }
+  .champsRPG {
+    width: 100%;
   }
 }
