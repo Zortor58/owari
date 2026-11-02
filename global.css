@@ -4424,250 +4424,266 @@ td.cellPOST {
 }
 
 /* ======================================================================
-   PAGE PROFIL (template profile_view_body)
+   PAGE PROFIL (profil avancé de Forumactif)
    ----------------------------------------------------------------------
-   .PFIL         = la carte du profil
-     .sidePFIL   = colonne de gauche : avatar, pseudo, contacts, activité
-     .mainPFIL   = colonne de droite : champs du profil, commentaire du staff
-   .rpgPFIL      = la fiche RPG, sous la carte
-   Sous 800px de large, les colonnes s'empilent.
+   Le profil avancé n'a pas de template : on habille en CSS la structure
+   générée par Forumactif.
+   - Onglets (Messages des visiteurs, Profil, Amis…) : liens .mainmenu
+   - Carte principale : table.forumline qui contient h1.profile-title
+       champs : #profile-advanced-details > dl (dt = intitulé, dd = valeur)
+   - Colonne de droite : modules table.forumline (.module-title)
+       le 1er module = pseudo, avatar et rang
    ====================================================================== */
 
-/* ---- La carte ---- */
-.PFIL {
-  display: flex;
-  align-items: stretch;
-  max-width: 1000px;
+/* ---- Cadre de la page (tableau qui contient tout le profil) ---- */
+table:has(> tbody > tr > td > table.forumline h1.profile-title) {
+  width: min(1200px, calc(100vw - 40px));
   margin: 30px auto;
+}
+
+/* Fil d'Ariane au-dessus du profil */
+table:has(> tbody > tr > td > table.forumline h1.profile-title) td.nav,
+table:has(> tbody > tr > td > table.forumline h1.profile-title) div.nav {
+  padding: 0 0 6px;
+  color: #93898f;
+  font-family: Lora;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+table:has(> tbody > tr > td > table.forumline h1.profile-title) div.nav {
+  justify-content: center;
+  gap: 6px;
+  width: 100%;
+}
+table:has(> tbody > tr > td > table.forumline h1.profile-title) div.nav a,
+table:has(> tbody > tr > td > table.forumline h1.profile-title) div.nav span,
+table:has(> tbody > tr > td > table.forumline h1.profile-title) div.nav strong {
+  color: #93898f !important;
+  font-weight: 400;
+}
+
+/* ---- Onglets ---- */
+td:has(> span.gen > a.mainmenu[href*="friends"]) {
+  padding: 10px 0 20px;
+  font-size: 0;
+  text-align: center;
+  white-space: normal !important;
+}
+td:has(> span.gen > a.mainmenu[href*="friends"]) > span.gen {
+  display: inline-block;
+  margin: 4px;
+  font-size: 0; /* masque les séparateurs entre les onglets */
+}
+td:has(> span.gen > a.mainmenu[href*="friends"]) a.mainmenu,
+td:has(> span.gen > a.mainmenu[href*="friends"]) strong {
+  display: inline-block;
+  margin: 0;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-family: Lora;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+td:has(> span.gen > a.mainmenu[href*="friends"]) a.mainmenu {
+  background: #efe7d5;
+  color: #3a3832 !important;
+}
+td:has(> span.gen > a.mainmenu[href*="friends"]) a.mainmenu:hover {
+  background: #3a3832;
+  color: #efe7d5 !important;
+}
+td:has(> span.gen > a.mainmenu[href*="friends"]) strong {
+  background: #3a3832;
+  color: #efe7d5;
+}
+
+/* ---- Carte principale ---- */
+table.forumline:has(h1.profile-title) {
+  width: 100% !important;
+  padding: 0;
   overflow: hidden;
   background: #fbf9f5;
   border-radius: 30px;
   box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
-  font-family: Lora;
-  color: #3a3832;
 }
-
-/* ---- Colonne de gauche ---- */
-.sidePFIL {
-  flex: 0 0 300px;
-  box-sizing: border-box;
-  padding: 40px 28px 35px;
+table.forumline:has(h1.profile-title) th {
+  padding: 26px 30px;
   background-color: #3a3832;
   background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+}
+h1.profile-title {
+  margin: 0;
   color: #efe7d5;
-  text-align: center;
-}
-.avPFIL {
-  width: 200px;
-  height: 400px;
-  margin: 0 auto 24px;
-  overflow: hidden;
-  border: 5px solid #efe7d5;
-  border-radius: 20px;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
-}
-.avPFIL img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-.namePFIL {
-  font-size: 26px;
-  line-height: 1.25;
+  font-family: Lora;
+  font-size: 22px;
+  font-weight: 400;
   letter-spacing: 5px;
+  text-align: center;
   text-transform: uppercase;
-  overflow-wrap: anywhere;
 }
-.namePFIL,
-.namePFIL span,
-.namePFIL strong {
+h1.profile-title span,
+h1.profile-title strong {
   color: #efe7d5 !important;
   font-weight: 400;
 }
-#ktactPFIL {
-  margin: 14px 0 0;
-}
-.ktactPFIL {
-  display: inline-block;
-  margin: 0 3px;
-}
-.ktactPFIL img {
-  max-height: 22px;
-  filter: grayscale(1);
-  opacity: 0.7;
-  transition: opacity 0.3s;
-}
-.ktactPFIL img:hover {
-  opacity: 1;
-}
-.adminPFIL {
-  margin-top: 26px;
-  text-align: left;
-}
-.lignePFIL {
-  padding: 9px 0;
-  border-bottom: 1px solid rgba(239, 231, 213, 0.2);
-  color: #d0cbc4;
-  font-size: 11px;
-  line-height: 1.5;
-}
-.lignePFIL span {
-  color: #a99995;
-  font-size: 10px;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-.lignePFIL a {
-  color: #efe7d5;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-}
-.lignePFIL a:hover {
-  color: #fff;
+table.forumline:has(h1.profile-title) td.row1 {
+  padding: 35px 40px 40px;
+  background: transparent;
 }
 
-/* ---- Colonne de droite ---- */
-.mainPFIL {
-  flex: 1 1 auto;
-  min-width: 0;
-  padding: 40px 50px 45px;
-}
-.tlePFIL {
-  margin: 0 0 22px;
-  padding-bottom: 10px;
-  background: linear-gradient(90deg, #93898f 0%, #a99995 40%, rgba(208, 203, 196, 0) 100%) left bottom / 100% 1.5px no-repeat;
-  font-size: 22px;
-  letter-spacing: 5px;
-  text-transform: uppercase;
-}
-.abtPFIL {
+/* ---- Champs du profil ---- */
+#profile-advanced-details {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   gap: 12px 18px;
+  font-family: Lora;
 }
-.champPFIL > div {
+#profile-advanced-details .separator,
+#profile-advanced-details .middleline:has(> .gen:empty) {
+  display: none;
+}
+#profile-advanced-details .middleline {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+#profile-advanced-details dl {
   position: relative;
-  height: 100%;
-  box-sizing: border-box;
+  width: auto;
+  margin: 0;
   padding: 12px 16px;
   background: #efe7d5;
   border-radius: 15px;
+}
+#profile-advanced-details dt {
+  margin: 0 0 4px;
+  font-size: 0;
+}
+#profile-advanced-details dt,
+#profile-advanced-details dt span {
+  color: #93898f !important;
+  font-weight: 400;
+}
+#profile-advanced-details dt span {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+/* Intitulé au-dessus de la valeur (Forumactif les met côte à côte) */
+#profile-advanced-details dl dt {
+  float: none;
+  width: auto;
+}
+#profile-advanced-details dl dd {
+  margin-left: 0;
+  padding-left: 0;
+}
+#profile-advanced-details dd {
+  margin: 0;
+  color: #3a3832;
   font-size: 13px;
   line-height: 1.6;
   overflow-wrap: anywhere;
 }
-.champPFIL .gen {
-  display: block;
-  margin-bottom: 4px;
-  color: #93898f;
-  font-size: 10px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-.champPFIL img,
-.champPFIL iframe {
+#profile-advanced-details dd img,
+#profile-advanced-details dd iframe {
   max-width: 100%;
   height: auto;
-}
-.commentPFIL {
-  margin-top: 35px;
-  font-size: 13px;
-  line-height: 1.7;
-}
-.commentPFIL-info {
-  margin-bottom: 10px;
-  color: #93898f;
-  font-size: 11px;
-  font-style: italic;
 }
 
-/* ---- Fiche RPG ---- */
-.rpgPFIL {
-  max-width: 1000px;
-  margin: 0 auto 40px;
+/* ---- Colonne de droite : modules ---- */
+td:has(> table.forumline .module-title) {
+  padding-left: 20px;
+}
+td:has(> table.forumline .module-title) > table.forumline {
+  margin-bottom: 15px;
+  padding: 0;
   overflow: hidden;
   background: #fbf9f5;
-  border-radius: 30px;
+  border-radius: 20px;
   box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+}
+td:has(> table.forumline .module-title) > table.forumline:not(:has(.module-title)) {
+  background: transparent;
+  box-shadow: none;
+}
+td:has(> table.forumline .module-title) td.catLeft {
+  padding: 14px 18px 10px;
+  background: transparent;
+  text-align: center;
+}
+.module-title {
   font-family: Lora;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
   color: #3a3832;
 }
-.tleRPG {
-  padding: 14px 20px;
-  background: #3a3832;
-  color: #efe7d5;
-  font-size: 14px;
+td:has(> table.forumline .module-title) td.row1 {
+  padding: 8px 18px 18px;
+  background: transparent;
+  color: #5c554b;
+  font-family: Lora;
+  font-size: 12px;
+}
+
+/* 1er module : pseudo, avatar et rang (même style que la colonne des messages) */
+td:has(> table.forumline .module-title) > table.forumline:first-of-type {
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+}
+td:has(> table.forumline .module-title) > table.forumline:first-of-type td.catLeft {
+  padding: 26px 18px 14px;
+}
+td:has(> table.forumline .module-title) > table.forumline:first-of-type .module-title,
+td:has(> table.forumline .module-title) > table.forumline:first-of-type .module-title span,
+td:has(> table.forumline .module-title) > table.forumline:first-of-type .module-title strong {
+  color: #efe7d5 !important;
+  font-size: 18px;
+  font-weight: 400;
   letter-spacing: 4px;
-  text-align: center;
-  text-transform: uppercase;
 }
-.boxRPG {
-  display: flex;
-  gap: 30px;
-  align-items: flex-start;
-  padding: 30px 40px;
+td:has(> table.forumline .module-title) > table.forumline:first-of-type .module-title em {
+  display: block;
+  margin-top: 4px;
+  color: #a99995;
+  font-size: 9px;
+  font-style: normal;
+  letter-spacing: 2px;
 }
-.imgRPG {
-  flex: 0 0 auto;
-}
-.imgRPG img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 15px;
-}
-.champsRPG {
-  flex: 1 1 auto;
-  min-width: 0;
-}
-.champRPG {
-  padding: 9px 0;
-  border-bottom: 1px solid #d0cbc4;
-  font-size: 13px;
-  overflow-wrap: anywhere;
-}
-.champRPG span {
-  color: #93898f;
+td:has(> table.forumline .module-title) > table.forumline:first-of-type td.row1 {
+  padding: 6px 18px 26px;
+  color: #d0cbc4;
   font-size: 10px;
   letter-spacing: 2px;
   text-transform: uppercase;
+}
+td:has(> table.forumline .module-title) > table.forumline:first-of-type td.row1 img {
+  display: block;
+  margin: 0 auto 14px;
+  border: 5px solid #efe7d5;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
 }
 
 /* ---- Tablette et téléphone ---- */
 @media (max-width: 800px) {
-  .PFIL {
-    flex-direction: column;
-    margin: 20px auto;
+  table.forumline:has(h1.profile-title) {
     border-radius: 20px;
   }
-  .sidePFIL {
-    flex: 0 0 auto;
-    padding: 30px 22px;
+  table.forumline:has(h1.profile-title) td.row1 {
+    padding: 25px 20px 30px;
   }
-  .avPFIL {
-    width: 150px;
-    height: 300px;
-  }
-  .adminPFIL {
-    max-width: 360px;
-    margin: 22px auto 0;
-  }
-  .mainPFIL {
-    padding: 30px 22px;
-  }
-  .tlePFIL {
-    font-size: 18px;
+  h1.profile-title {
+    font-size: 17px;
     letter-spacing: 3px;
   }
-  .rpgPFIL {
-    border-radius: 20px;
-  }
-  .boxRPG {
-    flex-direction: column;
-    align-items: center;
-    padding: 25px 22px;
-  }
-  .champsRPG {
-    width: 100%;
+  /* les modules passent sous la carte : plus de marge à gauche */
+  td:has(> table.forumline .module-title) {
+    padding-left: 0;
   }
 }
