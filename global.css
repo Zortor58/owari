@@ -24,7 +24,6 @@
   text-transform: uppercase;
 }
 #pa_container,
-#qeel-groupes div,
 .FRM,
 .LSBJ,
 .boxIIFRM,
@@ -70,10 +69,7 @@ table[width="800px"] {
 .sidenav_btn {
   position: fixed;
 }
-#page-footer,
-#qeel,
-#qeel-connectes24,
-#qeel_container {
+#page-footer {
   border-image: url(https://zupimages.net/up/20/27/blfy.png) 15 round;
 }
 .bodyline,
@@ -91,9 +87,6 @@ table[width="800px"] {
 #index-links a,
 #index-links a:active,
 #index-links a:hover,
-#qeel a,
-#qeel a:active,
-#qeel a:hover,
 a,
 a:hover {
   text-decoration: none !important;
@@ -128,25 +121,12 @@ label.label_suna {
 .sfDesc {
   pointer-events: none;
 }
-#page-footer,
-#qeel {
+#page-footer {
   padding-bottom: 20px;
 }
 #pa_link div {
   padding-top: 8px;
   padding-bottom: 8px;
-}
-.konoha_background {
-  background-image: url(https://zupimages.net/up/20/30/ve7v.png) !important;
-}
-.suna_background {
-  background-image: url(https://zupimages.net/up/20/30/xatz.png) !important;
-}
-.kumo_background {
-  background-image: url(https://zupimages.net/up/20/30/pc6s.png) !important;
-}
-.nukenin_background {
-  background-image: url(https://zupimages.net/up/20/30/lg86.png) !important;
 }
 blockquote {
   margin: revert !important;
@@ -175,10 +155,8 @@ div.cont_code {
   margin-bottom: 0 !important;
   background-color: transparent;
 }
-#qeel-stats b,
 .group-2.usr_grp_clr strong,
 .lmsgSBJ .group-2.usr_grp_clr strong,
-.qeel_group_container div a,
 .topictitle strong,
 select {
   color: #efe7d5;
@@ -887,15 +865,6 @@ label.label_nukenin {
   font-weight: 700;
   opacity: 0.8;
 }
-#qeel,
-#qeel_container {
-  border-top: 15px solid transparent;
-}
-#qeel,
-#qeel-connectes24,
-#qeel_container {
-  border-bottom: 15px solid transparent;
-}
 .pa_groupe_lien:hover {
   background: #3a3832;
   color: #efe7d5;
@@ -999,7 +968,6 @@ label.label_nukenin {
 .sfFRM a {
   margin-right: 0;
 }
-#qeel-stats u,
 .pa_news_wrap a,
 .pa_vote a:hover {
   text-decoration: none;
@@ -1305,8 +1273,6 @@ table[width="800px"] {
 .sfDesc {
   position: absolute;
 }
-#qeel-connectes,
-#qeel-connectes24,
 .sfFRM {
   overflow: auto;
   box-sizing: border-box;
@@ -1374,8 +1340,7 @@ table[width="800px"] {
   padding: 5px;
   transition: background-color 0.3s, color 0.3s;
 }
-#index-links a,
-#qeel-groupes div {
+#index-links a {
   border: 1px solid #c5c5c5;
   background: #fff;
   box-shadow: 3px 0 0 #edecec inset, -3px 0 0 #edecec inset, 0 3px 0 #edecec inset, 0 -3px 0 #edecec inset;
@@ -1393,18 +1358,7 @@ table[width="800px"] {
   font-weight: 400;
 }
 #index-links a,
-#qeel-connectes,
-#qeel-connectes24,
-#qeel-credits,
-#qeel-dernier div a strong,
-#qeel-dernier h3,
-#qeel-groupes div,
-#qeel-stats,
-#qeel-stats2 div,
-#qeel-titre h2,
-#qeel_container > tbody > tr:nth-child(2) > td > span,
 .lmsgSBJ,
-.qeel_titre,
 .tleSBJ {
   text-transform: uppercase;
 }
@@ -1414,14 +1368,10 @@ table[width="800px"] {
   background: #3a3832;
   overflow: hidden;
 }
-#qeel-stats,
-#qeel-stats2 div,
 .tleSBJ {
   letter-spacing: 1px;
 }
 .list_sujet_container th,
-.qeel24_titre,
-.qeel_group_container div,
 .topictitle a,
 .topictitle strong {
   text-transform: uppercase;
@@ -1450,10 +1400,7 @@ table[width="800px"] {
 .imgSBJ {
   margin-right: 5px;
 }
-#qeel-titre h2,
-.list_sujet_titre_sujet,
-.qeel24_titre div,
-.qeel_titre {
+.list_sujet_titre_sujet {
   border-bottom: 2px solid #efe7d5;
 }
 .modSBJ {
@@ -1492,25 +1439,14 @@ table[width="800px"] {
   font-size: 9px;
 }
 #index-links a,
-#qeel-connectes24,
-#qeel-dernier div,
-#qeel-dernier h3,
-#qeel-groupes div,
-#qeel-stats2 div,
 .lmsgSBJ,
 .nameSBJ,
 .pa_vote_box,
-.qeel24_titre div,
 .repSBJ,
 .vuesSBJ {
   text-align: center;
 }
-#qeel-connectes,
-#qeel-credits,
-#qeel-stats,
-#qeel-titre h2,
-#tlePOST,
-.qeel_titre {
+#tlePOST {
   text-align: right;
 }
 .imgSBJ,
@@ -1554,12 +1490,6 @@ table[width="800px"] {
   font-family: Lora;
   font-size: 10px;
 }
-#qeel-titre h2,
-.qeel24_titre,
-.qeel_titre {
-  color: #efe7d5;
-  font-weight: 300;
-}
 @media only screen and (max-width: 700px) {
   .FRM,
   .lmsgSBJ,
@@ -1590,246 +1520,11 @@ table[width="800px"] {
     display: none;
   }
 }
-#qeel_container {
-  background: url(https://zupimages.net/up/20/30/92hg.png) center/cover #3a3832;
-  height: 300px;
-  margin: 10px auto auto;
-  position: relative;
-  width: 100%;
-}
-.qeel_titre {
-  font-family: lora;
-  font-size: 3em;
-  width: 50%;
-  line-height: 39px;
-  margin-top: 20px;
-}
-#qeel-left,
-#qeel_container td {
-  width: 50%;
-}
-.qeel24_container {
-  position: relative;
-  z-index: 51;
-}
-#qeel_container > tbody > tr:nth-child(2) > td {
-  background: #efe7d5;
-  height: 100px;
-  overflow-y: scroll;
-  vertical-align: text-bottom;
-  text-align: right;
-  padding: 10px 20px 10px 100px;
-}
-#qeel_container > tbody > tr:nth-child(2) > td > span {
-  color: #3a3832;
-  font-family: Lora;
-  font-weight: 500;
-  letter-spacing: 1px;
-  font-size: 10px;
-}
-.qeel_group_container {
-  align-content: space-around;
-  display: flex;
-  flex-wrap: wrap;
-  height: 180px;
-  justify-content: center;
-  left: 20px;
-  position: absolute;
-  top: 26px;
-  width: 200px;
-}
-.qeel_group_container div {
-  width: 100%;
-  height: auto;
-  text-align: center;
-  background: #efe7d5;
-  color: #3a3832;
-  font-size: 12px;
-  font-weight: 500;
-  padding: 5px;
-  filter: grayscale(0.4);
-  transition: color 0.3s;
-}
-.partenaire_container img:hover,
-.qeel_group_container div:hover {
+.partenaire_container img:hover {
   filter: grayscale(0);
 }
-.qeel24_titre {
-  background: #3a3832;
-  font-family: Lora;
-  font-size: 27px;
-  padding-top: 20px;
-}
-.qeel24_titre div {
-  width: 400px;
-  margin: auto;
-  line-height: 23px;
-}
-#qeel {
-  background-image: url(https://i.postimg.cc/09p9GGbs/bandeau2.png);
-  background-size: 12.5%;
-  display: flex;
-  flex-wrap: wrap;
-  font-family: Lora;
-  margin: auto;
-  position: relative;
-  width: 100%;
-  padding-top: 20px;
-  height: 255px;
-  z-index: 51;
-}
-#qeel-titre {
-  height: 50px;
-  flex: 100%;
-}
-#qeel-titre div {
-  width: 100%;
-}
-#qeel-titre h2 {
-  font-family: Lora;
-  font-size: 40px;
-  font-style: normal;
-  font-variant: normal;
-  line-height: 33px;
-  padding-right: 10px;
-}
-#qeel-dernier h3,
-#qeel-stats2 div {
-  color: #efe7d5;
-  font-weight: 400;
-}
-#qeel-connectes24 {
-  background: #3a3832;
-  height: auto;
-  margin-right: 20px;
-  padding: 20px;
-  width: 100%;
-}
-#qeel-connectes24 td.row1 {
-  background-color: transparent;
-  font-family: Lora;
-  padding: 5px;
-}
-#qeel-mid {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  margin-left: 20px;
-  margin-right: 20px;
-  width: 300px;
-  height: 110px;
-  margin-top: 50px;
-}
-#qeel-dernier h3 {
-  font-family: Lora;
-  font-size: 27px;
-  margin: 0;
-}
-#qeel-dernier div {
-  background: #efe7d5;
-  height: 50px;
-  margin-top: 5px;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-#qeel-dernier div a strong {
-  color: #3a3832;
-  font-size: 20px;
-  font-weight: 500;
-  line-height: 50px;
-}
-#qeel-connectes {
-  background: #3a3832cc;
-  flex: 1;
-  font-family: Lora;
-  font-size: 11px;
-  height: 110px;
-  padding: 10px 10px 10px 230px;
-}
-#qeel-groupes {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-}
-#qeel-groupes div {
-  width: calc(100% / 3 - 2px);
-  font-size: 8px;
-  height: 35px;
-  margin-top: 3px;
-  line-height: 35px;
-  color: #a7a7a7;
-}
-#qeel-groupes div:first-child a {
-  color: #ed7171;
-}
-#qeel-groupes div:nth-child(2) a {
-  color: #c785d1;
-}
-#qeel-groupes div:nth-child(3) a {
-  color: #8ec5c9;
-}
-#qeel-groupes div:nth-child(4) a {
-  color: #78c69a;
-}
-#qeel-groupes div:nth-child(5) a {
-  color: #d2c853;
-}
-#qeel-groupes div:nth-child(6) a {
-  color: #dab15e;
-}
-#qeel-right {
-  display: flex;
-  flex: 1;
-  flex-wrap: wrap;
-  margin-right: 20px;
-  align-items: center;
-  justify-content: center;
-}
-#qeel-stats2 {
-  display: flex;
-  flex-direction: column;
-  height: 110px;
-}
-#qeel-stats2 div {
-  background: #3a3832cc;
-  display: flex;
-  flex: 1;
-  flex-direction: column;
-  font-size: 11px;
-  justify-content: center;
-  margin-bottom: 9px;
-  width: 100%;
-  font-family: Lora;
-}
-#qeel-stats i,
-#qeel-stats u {
-  font-style: inherit;
-  font-weight: 600 !important;
-  color: #efe7d5;
-  font-family: Lora;
-}
-#qeel-stats2 div:last-child {
-  margin-bottom: 0;
-}
-#qeel-stats {
-  align-self: start;
-  color: #efe7d5;
-  flex: 100%;
-  font-size: 10px;
-  font-weight: 500;
-  padding-top: 10px;
-  font-family: Lora;
-}
-#index-links a,
-#qeel-credits {
+#index-links a {
   font-size: 9px;
-}
-#qeel-credits {
-  color: #efe7d5;
-  flex: 100%;
-  align-self: end;
 }
 #index-links {
   width: 900px;
@@ -2720,16 +2415,6 @@ h4.post-content {
     margin-left: 6px;
     width: 96% !important;
   }
-  .qeel_group_container {
-    left: -47px;
-  }
-  .qeel_group_container div {
-    text-align: right;
-    padding-right: 35px;
-  }
-  #qeel-connectes {
-    padding: 10px 10px 10px 175px;
-  }
   .nav_arrows a {
     margin-right: 18px;
     font-size: 10px;
@@ -2789,19 +2474,6 @@ h4.post-content {
   #pa_link a {
     font-size: 11px;
   }
-  #qeel-mid {
-    display: flex;
-    flex-direction: column;
-    height: 110px;
-    justify-content: space-between;
-    margin-left: 20px;
-    margin-right: 20px;
-    margin-top: 50px;
-    width: 152px;
-  }
-  #qeel-stats {
-    padding-top: 22px;
-  }
 }
 #wrap {
   margin-right: 180px !important;
@@ -2844,12 +2516,6 @@ html {
   .link_stat2 a {
     padding: 6px 8px;
     font-size: 7px;
-  }
-  #qeel-titre h2 {
-    font-size: 30px;
-  }
-  .qeel_titre {
-    font-size: 2.2em;
   }
   #pa_link a {
     font-size: 10px;
@@ -3671,56 +3337,6 @@ table[width="800px"] {
   .cat-admin-frms .FRM.FRM-col {
     flex: 1 1 auto;
     height: auto;
-  }
-  #qeel {
-    height: auto;
-    padding: 20px;
-    gap: 15px;
-    box-sizing: border-box;
-  }
-  #qeel-left {
-    width: 100%;
-  }
-  #qeel-titre h2 {
-    font-size: 26px;
-    line-height: 28px;
-  }
-  #qeel-connectes {
-    padding: 10px;
-    height: auto;
-    max-height: 150px;
-  }
-  #qeel-mid,
-  #qeel-right {
-    flex: 1 1 100%;
-    width: auto;
-    height: auto;
-    margin: 0;
-  }
-  #qeel-dernier h3 {
-    font-size: 20px;
-  }
-  .qeel_group_container {
-    position: static;
-    order: 5;
-    width: 100%;
-    height: auto;
-    gap: 5px;
-  }
-  .qeel_group_container div {
-    flex: 1 1 calc(50% - 5px);
-    width: auto;
-    text-align: center;
-    padding-right: 5px;
-  }
-  #qeel-connectes24 {
-    margin-right: 0;
-  }
-  .qeel24_titre {
-    font-size: 20px;
-  }
-  .qeel24_titre div {
-    width: auto;
   }
   .pa_wrap {
     height: auto;
@@ -4685,5 +4301,218 @@ td:has(> table.forumline .module-title) > table.forumline:first-of-type td.row1 
   /* les modules passent sous la carte : plus de marge à gauche */
   td:has(> table.forumline .module-title) {
     padding-left: 0;
+  }
+}
+
+/* ======================================================================
+   QUI EST EN LIGNE (template index_box)
+   ----------------------------------------------------------------------
+   .QEEL             = la carte
+     .tleQEEL        = bandeau titre
+     .boxQEEL        = les trois blocs (.partQEEL)
+       .onlineQEEL   = membres en ligne + compteur
+       .numbersQEEL  = messages et membres
+       .newQEEL      = dernier inscrit
+     .regionsQEEL    = liens vers les régions (prévu, pas encore utilisé)
+     .lastQEEL       = membres connectés ces dernières 24 heures
+   ====================================================================== */
+
+.QEEL {
+  width: min(1200px, calc(100% - 40px));
+  margin: 40px auto 60px;
+  overflow: hidden;
+  background: #fbf9f5;
+  border-radius: 30px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  color: #3a3832;
+  font-family: Lora;
+}
+
+/* ---- Bandeau titre ---- */
+.tleQEEL {
+  margin: 0;
+  padding: 26px 30px;
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+  color: #efe7d5;
+  font-family: Lora;
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 5px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* ---- Les trois blocs ---- */
+.boxQEEL {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 18px;
+  padding: 35px 40px 18px;
+}
+.partQEEL {
+  padding: 18px 22px;
+  background: #efe7d5;
+  border-radius: 20px;
+}
+
+/* Petits intitulés en capitales (comme les champs du profil) */
+.labelQEEL {
+  margin-bottom: 8px;
+  color: #93898f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* Listes de pseudos */
+.listQEEL {
+  max-height: 120px;
+  overflow-y: auto;
+  font-size: 13px;
+  line-height: 1.8;
+}
+.listQEEL a,
+.newnameQEEL a {
+  transition: opacity 0.3s;
+}
+.listQEEL a:hover,
+.newnameQEEL a:hover {
+  opacity: 0.7;
+}
+.listQEEL br {
+  display: none;
+}
+/* le CSS général met les pseudos du staff en beige : on garde la couleur du groupe */
+.QEEL .listQEEL .usr_grp_clr strong {
+  color: inherit;
+}
+
+/* Compteur "2 en ligne · 1 enregistré · …" */
+.countQEEL {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #d0cbc4;
+  color: #5c554b;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.countQEEL strong {
+  color: #3a3832;
+  font-weight: 400;
+}
+
+/* Messages et membres : gros chiffre, légende en dessous */
+.numbersQEEL {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 14px;
+  text-align: center;
+}
+.numQEEL {
+  color: #93898f;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.numQEEL strong {
+  display: block;
+  color: #3a3832;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 1.2;
+}
+
+/* Dernier inscrit : version sombre, comme la colonne des messages */
+.newQEEL {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+  text-align: center;
+}
+.newQEEL .labelQEEL {
+  color: #a99995;
+}
+.newnameQEEL,
+.newnameQEEL a,
+.newnameQEEL strong {
+  color: #efe7d5 !important;
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ---- Régions (prévu) : pastilles comme les onglets du profil ---- */
+.regionsQEEL {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 40px 18px;
+}
+.regionsQEEL a {
+  padding: 7px 16px;
+  background: #efe7d5;
+  border-radius: 20px;
+  color: #3a3832 !important;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+.regionsQEEL a:hover {
+  background: #3a3832;
+  color: #efe7d5 !important;
+}
+
+/* ---- Dernières 24 heures ---- */
+.lastQEEL {
+  margin: 0 40px 35px;
+  padding: 18px 22px;
+  border: 1px solid #d0cbc4;
+  border-radius: 20px;
+}
+/* bloc masqué s'il est vide (option désactivée dans le panneau d'admin) */
+.lastQEEL:has(.listQEEL:empty) {
+  display: none;
+}
+.boxQEEL:has(+ .lastQEEL .listQEEL:empty) {
+  padding-bottom: 35px;
+}
+
+/* ---- Tablette et téléphone ---- */
+@media (max-width: 800px) {
+  .QEEL {
+    width: calc(100% - 30px);
+    border-radius: 20px;
+  }
+  .tleQEEL {
+    font-size: 17px;
+    letter-spacing: 3px;
+  }
+  .boxQEEL {
+    grid-template-columns: 1fr 1fr;
+    padding: 25px 20px 15px;
+    gap: 12px;
+  }
+  .onlineQEEL {
+    grid-column: 1 / -1;
+  }
+  .regionsQEEL {
+    padding: 0 20px 15px;
+  }
+  .lastQEEL {
+    margin: 0 20px 25px;
+  }
+}
+@media (max-width: 480px) {
+  .boxQEEL {
+    grid-template-columns: 1fr;
   }
 }
