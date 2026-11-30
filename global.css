@@ -4382,6 +4382,10 @@ td:has(> table.forumline .module-title) > table.forumline:first-of-type td.row1 
 .listQEEL br {
   display: none;
 }
+/* le CSS général met les pseudos du staff en beige : on garde la couleur du groupe */
+.QEEL .listQEEL .usr_grp_clr strong {
+  color: #3a3832;
+}
 
 /* Compteur "2 en ligne · 1 enregistré · …" */
 .countQEEL {
