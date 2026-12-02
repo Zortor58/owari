@@ -2501,7 +2501,7 @@ html {
   width: max-content;
   min-width: 0;
   max-width: 280px;
-  margin: 0;
+  margin: 18px 0 0; /* sous le bouton, au lieu de le chevaucher */
   border: 2px solid #efe7d5;
   border-radius: 10px;
   line-height: 15px;
@@ -4688,6 +4688,15 @@ table.forumline td > img[src$="empty.gif"]:not([class]) {
 .mp_nav2 .gensmall {
   color: #5c554b;
   font-family: Lora;
+}
+
+/* Résultats de recherche affichés en messages (ex. « messages de Admin ») :
+   icône de dossier devant "Sujet:" et fond gris écrit dans le template */
+table.search_wrap span.topictitle > img {
+  display: none;
+}
+table.search_wrap .postbody {
+  background: transparent !important;
 }
 
 /* ---- 6. Onglets du panneau de profil (Informations, Préférences…) ---- */
