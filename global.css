@@ -53,7 +53,6 @@ table[width="800px"] {
 #fa_toolbar,
 .ft_link,
 .ft_link a,
-.mainmenu,
 .sidenav a,
 .sidenav_btn {
   letter-spacing: 2px;
@@ -193,8 +192,7 @@ a:hover {
   transition: 0.2s ease-in-out;
 }
 .ft_link,
-.ft_link a,
-.mainmenu {
+.ft_link a {
   font-family: Lora;
   transition: 0.2s ease-in-out;
   text-transform: uppercase;
@@ -382,19 +380,16 @@ th.thBottom {
   right: 145px;
   font-weight: 900;
 }
-.menu_perso,
 .nav_arrows {
   z-index: 999;
   top: 10px;
   position: fixed;
 }
-.ft_link a,
-.mainmenu {
+.ft_link a {
   font-weight: 400;
 }
 .ft_link a:hover,
-.nav_arrows a:hover,
-a.mainmenu:hover {
+.nav_arrows a:hover {
   color: #fbf9f5 !important;
 }
 #fa_menulist {
@@ -467,9 +462,6 @@ a.mainmenu:hover {
   height: auto !important;
   line-height: 20px;
 }
-.menu_perso {
-  margin-left: 350px;
-}
 .nav_arrows {
   margin-left: 20px;
 }
@@ -477,35 +469,18 @@ a.mainmenu:hover {
   color: #3a3832;
   margin-right: 28px;
 }
-.mainmenu {
-  color: #3a3832 !important;
-  font-size: 16px;
-}
 .sidenav a,
 .sidenav_btn {
   font-family: lora;
   color: #3a3832;
-}
-.menu_perso > table > tbody > tr > td > a:nth-child(2),
-.menu_perso > table > tbody > tr > td > a:nth-child(3),
-.menu_perso > table > tbody > tr > td > a:nth-child(5) {
-  display: none;
-  position: absolute;
-  top: -50px;
-  margin-left: 0 !important;
 }
 .cat-admin-frms .frm-bg-img,
 .gotoSBJ br:first-of-type,
 .gotoSBJ img,
 .rpgPOST a:first-of-type,
 .rpgPOST br:first-of-type,
-.rpgPOST br:nth-of-type(2),
-a.mainmenu img,
-body > div.nav.menu_perso > table > tbody > tr > td > a:nth-child(5) {
+.rpgPOST br:nth-of-type(2) {
   display: none;
-}
-a.mainmenu {
-  margin-left: 15px;
 }
 .ava_vide {
   display: none;
@@ -2344,16 +2319,11 @@ h4.post-content {
     padding: 10px 19px;
   }
   #fa_right,
-  .ft_link a,
-  .mainmenu {
+.ft_link a {
     font-size: 12px;
   }
   #fa_search {
     margin-left: 102px !important;
-  }
-  .menu_perso {
-    margin-left: 304px;
-    top: 12px;
   }
   #fa_right {
     margin-top: 6px;
@@ -2368,9 +2338,6 @@ h4.post-content {
   }
   #fa_search #fa_textarea {
     width: 100px;
-  }
-  .menu_perso {
-    margin-left: 196px;
   }
   .pa_groupe_info {
     width: 70% !important;
@@ -2423,15 +2390,8 @@ h4.post-content {
   .nav_arrows {
     top: 13px;
   }
-  .menu_perso {
-    margin-left: 62px;
-  }
-  a.mainmenu {
-    margin-left: 11px;
-  }
   #fa_right,
-  .ft_link a,
-  .mainmenu {
+.ft_link a {
     font-size: 11px;
   }
 }
@@ -2442,8 +2402,7 @@ h4.post-content {
 }
 @media only screen and (max-width: 1100px) {
   #fa_right,
-  .ft_link a,
-  a.mainmenu {
+.ft_link a {
     font-size: 9px;
   }
   .ava_vide,
@@ -2453,12 +2412,6 @@ h4.post-content {
   .nav_arrows {
     margin-left: 5px;
     top: 14px;
-  }
-  .menu_perso {
-    margin-left: 54px;
-  }
-  a.mainmenu {
-    margin-left: 0;
   }
   .ft_link {
     top: 41px;
@@ -2498,12 +2451,8 @@ html {
 }
 @media only screen and (max-width: 900px) {
   #fa_right,
-  .ft_link a,
-  a.mainmenu {
+.ft_link a {
     font-size: 8px;
-  }
-  a.mainmenu {
-    margin-left: 4px;
   }
   .ft_link {
     top: 45px;
@@ -4513,5 +4462,234 @@ td:has(> table.forumline .module-title) > table.forumline:first-of-type td.row1 
 @media (max-width: 480px) {
   .boxQEEL {
     grid-template-columns: 1fr;
+  }
+}
+
+/* ======================================================================
+   MENU DU HAUT (overall_header, à côté des flèches ▲ ▼)
+   ----------------------------------------------------------------------
+   Menu écrit à la main à la place du menu personnalisable de Forumactif.
+   .MENU = la barre, un <a> par bouton
+   ====================================================================== */
+
+.MENU {
+  position: fixed;
+  top: 14px;
+  left: 75px;
+  z-index: 999;
+  display: flex;
+  gap: 28px;
+  font-family: Lora;
+  white-space: nowrap;
+}
+.MENU a {
+  padding-bottom: 3px;
+  color: #3a3832 !important;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  /* trait qui se dessine sous le lien au survol */
+  background: linear-gradient(#3a3832, #3a3832) left bottom / 0 1px no-repeat;
+  transition: background-size 0.3s;
+}
+.MENU a:hover {
+  background-size: 100% 1px;
+}
+
+/* ---- Téléphone ---- */
+@media (max-width: 800px) {
+  .MENU {
+    left: 65px;
+    gap: 16px;
+  }
+  .MENU a {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+}
+
+/* ---- Barre Forumactif en haut à droite (Bienvenue, Notifications, Connexion…) ----
+   Forumactif les met en blanc : illisible sur le fond beige */
+#fa_toolbar #fa_right a,
+#fa_toolbar #fa_right #fa_welcome,
+#fa_toolbar #fa_right #fa_notifications {
+  color: #3a3832 !important;
+  font-family: Lora;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: opacity 0.3s;
+}
+#fa_toolbar #fa_right a:hover {
+  opacity: 0.6;
+}
+
+/* ======================================================================
+   BOUTONS DE FORUMACTIF EN TEXTE
+   ----------------------------------------------------------------------
+   Forumactif affiche ses boutons (Répondre, Citer, Éditer…) sous forme
+   d'images réglées dans le panneau d'admin. Ici on cache ces images et
+   on écrit le texte du bouton à la place, avec le style du forum.
+   Chaque bouton est reconnu par l'adresse de son lien (href) ; le
+   ":has(> img)" évite de toucher aux liens qui sont déjà du texte.
+
+   Pour renommer un bouton : changer le texte de son "content".
+   ====================================================================== */
+
+/* ---- 1. On cache les images des boutons ---- */
+a[href*="mode=newtopic"] > img,
+a[href*="mode=reply"] > img,
+a[href$="privmsg?mode=post"] > img,
+a[href*="mode=quote"] > img,
+a[href*="mode=editpost"] > img,
+a[href*="mode=delete"] > img,
+a[href*="modcp?mode=ip"] > img,
+a[href*="privmsg?mode=post&u="] > img,
+a.profile-icon > img,
+a[target="_blank"] > img[alt^="http"],
+a[href*="modcp?mode="] > img,
+a[href*="/merge?"] > img,
+.navPOST a > img[class*="sprite-arrow"],
+td.browse-arrows a > img {
+  display: none;
+}
+
+/* ---- 2. Gros boutons : nouveau sujet, répondre, nouveau MP ---- */
+a[href*="mode=newtopic"]:has(> img),
+a[href*="mode=reply"]:has(> img),
+a[href$="privmsg?mode=post"]:has(> img) {
+  display: inline-block;
+  margin: 0 4px;
+  padding: 7px 18px;
+  background: #3a3832;
+  border-radius: 20px;
+  color: #efe7d5 !important;
+  font-family: Lora;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s;
+}
+a[href*="mode=newtopic"]:has(> img):hover,
+a[href*="mode=reply"]:has(> img):hover,
+a[href$="privmsg?mode=post"]:has(> img):hover {
+  background: #5c554b;
+}
+a[href*="mode=newtopic"]:has(> img)::after   { content: "Nouveau sujet"; }
+a[href*="mode=reply"]:has(> img)::after      { content: "Répondre"; }
+a[href$="privmsg?mode=post"]:has(> img)::after { content: "Nouveau message"; }
+
+/* ---- 3. Petits boutons : outils des messages, contacts ---- */
+a[href*="mode=quote"]:has(> img),
+a[href*="mode=editpost"]:has(> img),
+a[href^="/post?"][href*="mode=delete"]:has(> img),
+a[href*="modcp?mode=ip"]:has(> img),
+a[href*="privmsg?mode=post&u="]:has(> img),
+a.profile-icon:has(> img),
+a[target="_blank"]:has(> img[alt^="http"]) {
+  display: inline-block;
+  margin: 2px;
+  padding: 5px 12px;
+  border-radius: 15px;
+  color: #5c554b !important;
+  font-family: Lora;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+a[href*="mode=quote"]:has(> img):hover,
+a[href*="mode=editpost"]:has(> img):hover,
+a[href^="/post?"][href*="mode=delete"]:has(> img):hover,
+a[href*="modcp?mode=ip"]:has(> img):hover,
+a[href*="privmsg?mode=post&u="]:has(> img):hover,
+a.profile-icon:has(> img):hover,
+a[target="_blank"]:has(> img[alt^="http"]):hover {
+  background: #3a3832;
+  color: #efe7d5 !important;
+}
+a[href*="mode=quote"]:has(> img)::after           { content: "Citer"; }
+a[href*="mode=editpost"]:has(> img)::after        { content: "Éditer"; }
+a[href^="/post?"][href*="mode=delete"]:has(> img)::after          { content: "Supprimer"; }
+a[href*="modcp?mode=ip"]:has(> img)::after        { content: "IP"; }
+a[href*="privmsg?mode=post&u="]:has(> img)::after { content: "MP"; }
+a.profile-icon:has(> img.i_icon_profile)::after   { content: "Profil"; }
+a[target="_blank"]:has(> img[alt^="http"])::after { content: "Fiche"; }
+
+/* Contacts dans la colonne sombre des messages : version claire */
+.ktactPOST a.profile-icon:has(> img),
+.ktactPOST a[target="_blank"]:has(> img[alt^="http"]) {
+  border: 1px solid rgba(239, 231, 213, 0.35);
+  color: #efe7d5 !important;
+}
+.ktactPOST a.profile-icon:has(> img):hover,
+.ktactPOST a[target="_blank"]:has(> img[alt^="http"]):hover {
+  background: #efe7d5;
+  color: #3a3832 !important;
+}
+
+/* Outils sous le message (bandeau sombre du pied de message) : version claire */
+.datePOST .toolsPOST a[href]:has(> img) {
+  color: #d0cbc4 !important;
+}
+.datePOST .toolsPOST a[href]:has(> img):hover {
+  background: #efe7d5;
+  color: #3a3832 !important;
+}
+
+/* ---- 4. Outils de modération (bas du sujet) ---- */
+a[href*="modcp?mode="]:not([href*="mode=ip"]):has(> img),
+a[href*="/merge?"]:has(> img) {
+  display: inline-block;
+  margin: 2px;
+  padding: 5px 12px;
+  border: 1px solid #d0cbc4;
+  border-radius: 15px;
+  color: #93898f !important;
+  font-family: Lora;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: border-color 0.3s, color 0.3s;
+}
+a[href*="modcp?mode="]:not([href*="mode=ip"]):has(> img):hover,
+a[href*="/merge?"]:has(> img):hover {
+  border-color: #3a3832;
+  color: #3a3832 !important;
+}
+a[href*="modcp?mode=delete"]:has(> img)::after { content: "Supprimer"; }
+a[href*="modcp?mode=trash"]:has(> img)::after  { content: "Corbeille"; }
+a[href*="modcp?mode=move"]:has(> img)::after   { content: "Déplacer"; }
+a[href*="modcp?mode=lock"]:has(> img)::after   { content: "Verrouiller"; }
+a[href*="modcp?mode=unlock"]:has(> img)::after { content: "Déverrouiller"; }
+a[href*="modcp?mode=split"]:has(> img)::after  { content: "Diviser"; }
+a[href*="/merge?"]:has(> img)::after           { content: "Fusionner"; }
+
+/* la cellule est en "nowrap" : on laisse les boutons passer à la ligne */
+td:has(> span > a.btn-flat) {
+  white-space: normal;
+}
+td:has(> span > a.btn-flat) > span {
+  display: inline !important;
+}
+
+/* ---- 5. Flèches de navigation (fil d'Ariane et bas de sujet) ---- */
+.navPOST a:has(> img[class*="sprite-arrow"]),
+td.browse-arrows a:has(> img) {
+  margin: 0 6px;
+}
+.navPOST a:has(> img[alt="Voir le sujet précédent"])::after { content: "‹ Précédent"; }
+.navPOST a:has(> img[alt="Voir le sujet suivant"])::after   { content: "Suivant ›"; }
+.navPOST a:has(> img[alt="Aller en bas"])::after,
+td.browse-arrows a:has(> img[alt="Aller en bas"])::after    { content: "Bas ▾"; }
+td.browse-arrows a:has(> img[alt="Revenir en haut"])::after { content: "Haut ▴"; }
+
+/* ---- Téléphone : Nouveau sujet / Répondre au-dessus de "Surveiller ce sujet" ---- */
+@media (max-width: 800px) {
+  tr:has(> td > span.nav > a > img[alt="Répondre au sujet"]) > td {
+    display: block;
+    width: auto;
+    padding: 4px 0;
+    text-align: center !important;
   }
 }
