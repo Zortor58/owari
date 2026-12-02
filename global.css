@@ -18,7 +18,6 @@
 #page-footer a,
 .link_stat a,
 .link_stat2 a,
-.search_wrap h2,
 .selectCode,
 .sidenav a {
   text-transform: uppercase;
@@ -160,9 +159,6 @@ div.cont_code {
 select {
   color: #efe7d5;
 }
-.search_wrap h2 {
-  font-size: small;
-}
 td.catSides,
 td.spaceRow,
 th.thCornerL,
@@ -170,11 +166,6 @@ th.thCornerR,
 th.thSides {
   border-width: 0 !important;
 }
-.nav_search a,
-.nav_search h1 {
-  display: inline-block !important;
-}
-.nameLMBER span strong,
 a:hover {
   color: #fff;
 }
@@ -239,7 +230,6 @@ th.thBottom {
 .sceditor-button {
   margin: 2px !important;
 }
-#imgLMBER,
 .ava_vide,
 .cat-admin-frms .sfFRM a,
 .fa_avatar,
@@ -540,24 +530,17 @@ th.thBottom {
 .btn_surveiller,
 .cat-admin-frms .lmsgFRM,
 .lmsgFRM,
-.mp_nav a,
-.mp_nav span,
-.nameLMBER,
 .navPOST a,
-.nav_search .nav,
 .pa_lastpost_titre,
 .pa_news,
 .pa_news_wrap,
 .pa_vote_box,
-.profilwrap th,
-.search_wrap > tbody > tr:first-child > td > h1,
 .secondarytitle,
 .secondarytitle h2,
 .sfFRM a,
 .staffSHAM ul li,
 .tleCAT_titre,
 .tleFRM,
-.tleLMBER th,
 h2.post-content,
 h3.post-content {
   text-transform: uppercase;
@@ -1823,7 +1806,6 @@ img,
 table.bodylinewidth {
   max-width: 100%;
 }
-#imgLMBER:hover .stsLMBER,
 .pa_wrap .pa-fleche:hover {
   opacity: 1;
 }
@@ -2044,188 +2026,8 @@ table.bodylinewidth {
   height: 100px;
   width: 200px;
 }
-#MBER,
-#imgLMBER,
-.imgLMBER {
-  height: 160px;
-  overflow: hidden;
-}
-.memberlistbox {
-  background-image: url(https://zupimages.net/up/20/29/1q5n.png);
-  margin-bottom: 100px;
-  padding: 50px 50px 50px 135px;
-}
-.tleLMBER {
-  background: #f1f0f5;
-  margin: 0 auto 5px;
-}
-.tleLMBER th {
-  background: url(https://zupimages.net/up/20/28/bo04.png) #2d3a58;
-  color: #fff;
-  font-family: teko;
-  font-weight: 500;
-  font-size: 26px;
-  margin-bottom: 5px;
-  padding: 10px;
-}
-#MBER {
-  float: left;
-  margin: 5px;
-  width: 220px;
-}
-#imgLMBER:hover {
-  box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
-}
-.imgLMBER {
-  position: relative;
-  width: 200px;
-}
-.imgLMBER div img {
-  margin-left: -100px;
-  position: absolute;
-  width: 200px;
-  filter: grayscale(0.7);
-}
-.nameLMBER {
-  position: absolute;
-  z-index: 3;
-  margin-top: -145px;
-  margin-left: -15px;
-  width: 150px;
-  padding: 5px;
-  text-align: left;
-  font-family: Arial;
-  background: #000;
-  transition: 0.45s linear;
-}
-#imgLMBER:hover .nameLMBER {
-  margin-left: 0;
-  margin-top: -160px;
-  padding: 10px 5px;
-  text-align: center;
-  transform: rotate(0);
-  width: 201px;
-}
-.stsLMBER {
-  background: #252e3cd1;
-  color: #fff !important;
-  font-family: Arial;
-  font-size: 10px;
-  height: 130px;
-  margin-top: -130px;
-  opacity: 0;
-  overflow: hidden;
-  padding: 15px 20px 0;
-  position: absolute;
-  text-align: justify;
-  transition: opacity 0.35s linear;
-  width: 200px;
-}
-.stsLMBER div {
-  display: inline-block;
-  margin-bottom: 5px;
-  width: 75px;
-  padding: 5px;
-  text-align: center;
-  background: #fff;
-  color: #000;
-}
-.stsLMBER span {
-  display: block;
-  margin: 5px auto;
-  padding-bottom: 5px;
-  text-align: center;
-  border-bottom: 1px solid #fff;
-  color: #fff !important;
-}
-.profilwrap span,
-.profilwrap th {
-  color: #e9e9ee !important;
-  border: none !important;
-}
-.btnLMBER {
-  display: block !important;
-  margin: auto;
-  margin-bottom: 0 !important;
-  width: 160px !important;
-  padding: 5px 0 !important;
-  background: 0 0 !important;
-}
-.btnLMBER img {
-  max-height: 15px;
-  filter: grayscale(1);
-}
-.th_preview {
-  background: url(https://zupimages.net/up/20/28/bo04.png) #2d3a58 !important;
-  color: #fff !important;
-  font-family: teko !important;
-  font-size: 26px !important;
-  font-weight: 500 !important;
-  margin-bottom: 5px !important;
-  padding: 10px !important;
-  text-transform: uppercase !important;
-}
-.mp_nav2,
-.navprofil {
-  padding-bottom: 10px;
-}
-.navprofil {
-  background-color: #394867;
-  color: #fff;
-  letter-spacing: 0 !important;
-  margin: AUTO;
-  white-space: nowrap;
-  background-repeat: no-repeat;
-  text-shadow: 2px 1px 0 #262f3d;
-  background-position: center;
-}
-.navprofil a.mainmenu {
-  font-size: 12px !important;
-  letter-spacing: 2px !important;
-  margin-left: 1px !important;
-}
-.navprofil table {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.profilwrap {
-  color: #e9e9ee;
-}
-.profilwrap th {
-  background: #2a3959;
-  font-size: 20px;
-  font-family: teko;
-  font-weight: 300;
-  letter-spacing: 2px;
-  padding-top: 5px;
-  line-height: 29px;
-}
-.search_wrap > tbody > tr:first-child > td,
 h2.post-content {
   background-image: url(https://zupimages.net/up/20/28/bo04.png);
-}
-.profilwrap tr {
-  height: 70px;
-}
-.profilwrap .inputbox,
-.profilwrap .post,
-.profilwrap select {
-  color: #232f47 !important;
-  font-weight: 700;
-  font-size: 12px;
-}
-.mp_nav a,
-.mp_nav span,
-.nav_search .nav,
-.search_wrap > tbody > tr:first-child > td > h1 {
-  font-family: teko;
-  font-weight: 500;
-  letter-spacing: 2px;
-}
-.mp_nav a,
-.mp_nav span {
-  font-size: 15px;
 }
 .profilsign form {
   margin: auto;
@@ -2235,9 +2037,6 @@ h2.post-content {
   width: 85% !important;
   height: auto;
 }
-input {
-  color: #232f47 !important;
-}
 .body_profil > table > tbody > tr > td:nth-child(2) > div.hidden-if-toolbar-deactivated > table,
 .body_profil > table > tbody > tr > td:nth-child(2) > form > table:nth-child(3),
 .body_profil > table > tbody > tr > td:nth-child(2) > table:nth-child(8),
@@ -2245,36 +2044,6 @@ input {
   width: 955px !important;
   margin: auto;
   width: min(955px, calc(100vw - 40px)) !important;
-}
-.nav_search .nav {
-  font-size: 20px;
-  color: #232f47;
-}
-.search_wrap > tbody > tr:first-child > td {
-  border: none;
-}
-.search_wrap > tbody > tr:first-child > td > h1 {
-  color: #f1f0f5;
-  font-size: 23px;
-  line-height: 40px;
-}
-.search_wrap th {
-  border: none !important;
-}
-.mp_nav {
-  background: #232f47;
-  padding: 10px;
-}
-.mp_nav a,
-.mp_nav2 select {
-  color: #0e1425;
-}
-.mp_nav span {
-  color: #f1f0f5;
-}
-.mp_nav2 {
-  background: #0e1425;
-  padding-top: 10px;
 }
 .ajax-profil_edit {
   position: absolute;
@@ -3045,8 +2814,6 @@ table[width="800px"] {
 .table_reponserapide {
   max-width: min(1500px,calc(100vw - 40px)) !important;
 }
-.tleLMBER,
-.navprofil,
 .profilsign form {
   width: min(955px,calc(100vw - 40px));
 }
@@ -3092,17 +2859,6 @@ table[width="800px"] {
     white-space: normal;
     text-align: center;
     box-shadow: none;
-  }
-  .stsLMBER {
-    opacity: 1;
-  }
-  #imgLMBER .nameLMBER {
-    transform: rotate(0);
-    margin-left: 0;
-    margin-top: -160px;
-    padding: 10px 5px;
-    text-align: center;
-    width: 201px;
   }
   .list_sujet_avatar {
     display: none;
@@ -3368,19 +3124,8 @@ table[width="800px"] {
   .postbody {
     overflow-wrap: anywhere;
   }
-  .tleLMBER,
   .profilsign form {
     width: 100%;
-  }
-  .navprofil {
-    white-space: normal;
-  }
-  .memberlistbox {
-    padding: 30px 15px;
-  }
-  #MBER {
-    float: none;
-    margin: 5px auto;
   }
 }
 /* ------------------------------------------------------------------
@@ -4568,6 +4313,7 @@ a[href$="privmsg?mode=post"]:has(> img) {
   font-size: 11px;
   letter-spacing: 2px;
   text-transform: uppercase;
+  white-space: nowrap;
   transition: background 0.3s;
 }
 a[href*="mode=newtopic"]:has(> img):hover,
@@ -4691,5 +4437,532 @@ td.browse-arrows a:has(> img[alt="Revenir en haut"])::after { content: "Haut ▴
     width: auto;
     padding: 4px 0;
     text-align: center !important;
+  }
+}
+
+/* ======================================================================
+   PAGES DE FORUMACTIF (recherche, sujets surveillés, groupes, MP,
+   édition du profil, FAQ, calendrier, statistiques…)
+   ----------------------------------------------------------------------
+   Ces pages n'ont pas de template à elles : elles utilisent les tableaux
+   standards de Forumactif (table.forumline, th / catHead pour les titres,
+   row1 / row2 / row3 pour les lignes, catBottom pour le bas).
+   On leur donne le même habillage que le reste du forum : carte crème,
+   bandeau brun, champs et boutons arrondis.
+
+   Les tableaux déjà habillés ailleurs sont exclus :
+   profil avancé (h1.profile-title), modules du profil (.module-title),
+   liste des sujets (.LSBJ).
+   ====================================================================== */
+
+/* ---- 1. La carte ---- */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)):is(:has(> tbody > tr > th), :has(> tbody > tr > td.catHead), :has(> tbody > tr > td.catBottom)) {
+  margin: 25px auto;
+  padding: 0;
+  overflow: hidden;
+  background: #fbf9f5;
+  border: 0;
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  color: #3a3832 !important;
+  font-family: Lora;
+}
+
+/* ---- 2. Bandeaux de titre ---- */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > th,
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td.catHead {
+  padding: 16px 20px;
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+  border: 0 !important;
+  color: #efe7d5 !important;
+  font-family: Lora !important; /* certains titres ont une police écrite dans le template */
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > :is(th, td.catHead) :is(h1, h2, span, a, strong, .cattitle, .pagetitle) {
+  margin: 0;
+  color: #efe7d5 !important;
+  font-family: Lora;
+  font-size: inherit;
+  font-weight: 400;
+  letter-spacing: inherit;
+}
+/* Ligne d'en-têtes de colonnes (plusieurs th côte à côte) : plus discrète */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr:has(> th + th) > th {
+  padding: 10px 12px;
+  background: #efe7d5;
+  color: #93898f !important;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+/* Sous-titres à l'intérieur d'un tableau (catSides) */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td.catSides {
+  padding: 10px 16px;
+  background: #efe7d5;
+  border: 0;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td.catSides :is(span, .cattitle) {
+  color: #5c554b !important;
+  font-family: Lora;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* ---- 3. Lignes ---- */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td:is(.row1, .row2, .row3, .row3Right) {
+  padding: 12px 16px;
+  background: transparent;
+  border-bottom: 1px solid #efe7d5;
+  color: #3a3832;
+  font-family: Lora;
+  font-size: 12px;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) :is(.gen, .genmed, .gensmall, .postdetails, .name) {
+  color: #3a3832;
+  font-family: Lora;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) .gensmall {
+  color: #5c554b;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) a {
+  color: #5c554b;
+  transition: color 0.3s;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) a:hover {
+  color: #93898f !important;
+}
+
+/* Bas du tableau (boutons de validation) */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td.catBottom {
+  padding: 16px 20px;
+  background: #efe7d5;
+  border: 0;
+  text-align: center;
+}
+
+/* ---- 4. Champs de formulaire ---- */
+input,
+textarea,
+select {
+  color: #3a3832;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) :is(input.post, input.inputbox, input[type="text"], input[type="password"], input[type="email"], textarea, select),
+.tleLMBER :is(input.post, select) {
+  padding: 6px 12px;
+  background: #fbf9f5;
+  border: 1px solid #d0cbc4;
+  border-radius: 12px;
+  color: #3a3832 !important;
+  font-family: Lora;
+  font-size: 12px;
+  font-weight: 400;
+}
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) :is(input.post, input.inputbox, textarea, select):focus {
+  border-color: #93898f;
+  outline: none;
+}
+
+/* ---- 5. Listes de sujets (recherche, sujets surveillés, favoris…) ---- */
+table.forumline .topictitle,
+table.forumline .topic-title {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 400;
+}
+table.forumline:not(:has(.LSBJ)) .topictitle a,
+table.forumline:not(:has(.LSBJ)) a.topictitle {
+  color: #3a3832 !important;
+  font-family: Lora;
+  font-size: 13px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+table.forumline:not(:has(.LSBJ)) a.topictitle:hover {
+  color: #93898f !important;
+}
+/* Préfixe de sujet ("Note:", "Important:"…) */
+table.forumline .topic-title > strong {
+  margin-right: 6px;
+  color: #93898f;
+  font-size: 9px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+/* Pseudos : couleur du groupe (le CSS général les met en beige) */
+table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) .usr_grp_clr strong {
+  color: inherit;
+}
+/* Pastille "nouveaux messages / pas de nouveaux messages" à la place de l'icône de dossier */
+table.forumline td:has(> img[alt*="messages"]) > img {
+  display: none;
+}
+table.forumline td:has(> img[alt*="messages"])::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border: 1px solid #a99995;
+  border-radius: 50%;
+}
+table.forumline td:has(> img[alt^="Nouveaux"])::before {
+  background: #3a3832;
+  border-color: #3a3832;
+}
+/* Petites icônes Forumactif vides (sprites) dans les listes */
+table.forumline .topic-title > img[class^="sprite-"],
+table.forumline td > img[src$="empty.gif"]:not([class]) {
+  display: none;
+}
+
+/* ---- Fil d'Ariane en haut des pages ("Owari no Ato :: Calendrier") ---- */
+:is(td.nav, span.nav):has(a.nav[href="/"]) {
+  color: #a99995;
+  font-family: Lora;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+:is(td.nav, span.nav):has(a.nav[href="/"]) a.nav,
+:is(td.nav, span.nav):has(a.nav[href="/"]) a.nav span {
+  color: #93898f !important;
+  font-family: Lora;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+:is(td.nav, span.nav):has(a.nav[href="/"]) a.nav:hover,
+:is(td.nav, span.nav):has(a.nav[href="/"]) a.nav:hover span {
+  color: #3a3832 !important;
+}
+
+/* ---- Fil d'Ariane des pages d'écriture (nouveau sujet, réponse, MP) ---- */
+.nav_search {
+  display: block;
+  margin: 30px auto 0;
+  color: #a99995;
+  font-family: Lora;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.nav_search h1 {
+  display: inline;
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+}
+.nav_search a,
+.nav_search a span {
+  display: inline !important; /* les liens .nav sont en flex ailleurs */
+  color: #93898f !important;
+  font-size: 10px;
+  transition: color 0.3s;
+}
+.nav_search a:hover,
+.nav_search a:hover span {
+  color: #3a3832 !important;
+}
+
+/* Listes déroulantes hors des tableaux (MP, saut de forum…) */
+.mp_nav2 select {
+  padding: 4px 10px;
+  background: #fbf9f5;
+  border: 1px solid #d0cbc4;
+  border-radius: 12px;
+  font-family: Lora;
+  font-size: 12px;
+}
+.mp_nav2 .gensmall {
+  color: #5c554b;
+  font-family: Lora;
+}
+
+/* ---- 6. Onglets du panneau de profil (Informations, Préférences…) ---- */
+.navprofil {
+  width: min(1100px, calc(100vw - 40px));
+  margin: 30px auto 0;
+  padding: 0;
+  background: none;
+  text-shadow: none;
+  white-space: normal;
+}
+.navprofil table {
+  display: block;
+}
+.navprofil td {
+  font-size: 0;
+  text-align: center !important;
+}
+.navprofil span.gen {
+  display: inline-block;
+  margin: 4px;
+  font-size: 0; /* masque les séparateurs | */
+}
+.navprofil a.mainmenu,
+.navprofil strong {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-family: Lora;
+  font-size: 10px !important;
+  font-weight: 400;
+  letter-spacing: 2px !important;
+  text-transform: uppercase;
+  transition: background 0.3s, color 0.3s;
+}
+.navprofil a.mainmenu {
+  margin: 0 !important;
+  background: #efe7d5;
+  color: #3a3832 !important;
+}
+.navprofil a.mainmenu:hover {
+  background: #3a3832;
+  color: #efe7d5 !important;
+}
+.navprofil strong {
+  background: #3a3832;
+  color: #efe7d5;
+}
+
+/* ---- 7. Messages privés : dossiers et jauge ---- */
+.mp_nav {
+  width: min(1100px, calc(100vw - 40px));
+  margin: 30px auto 0;
+  font-family: Lora;
+}
+.mp_nav img[id^="i_msg_"] {
+  display: none;
+}
+.mp_nav .gen b,
+.mp_nav .gen a {
+  display: inline-block;
+  padding: 7px 16px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+.mp_nav .gen b {
+  background: #3a3832;
+  color: #efe7d5;
+}
+.mp_nav .gen b a {
+  padding: 0;
+  color: inherit !important;
+}
+.mp_nav .gen b:has(> a) {
+  background: #efe7d5;
+  color: #3a3832;
+  transition: background 0.3s, color 0.3s;
+}
+.mp_nav .gen b:has(> a):hover {
+  background: #3a3832;
+  color: #efe7d5;
+}
+/* Jauge de la boîte de réception */
+.mp_nav table.bodyline {
+  padding: 10px 14px;
+  background: #fbf9f5;
+  border-radius: 15px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+}
+.mp_nav table.bodyline td,
+.mp_nav table.bodyline .gensmall {
+  background: transparent;
+  color: #5c554b;
+  font-family: Lora;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+.mp_nav td.pourcentback {
+  background: #efe7d5;
+  border-radius: 4px;
+}
+.mp_nav td.pourcentback img {
+  background: #3a3832;
+  border-radius: 4px;
+}
+.mp_nav2 {
+  background: none;
+}
+
+/* ---- 8. Liste des membres ---- */
+/* Formulaire de recherche */
+.tleLMBER {
+  margin: 30px auto 25px;
+  overflow: hidden;
+  background: #fbf9f5;
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  font-family: Lora;
+}
+.tleLMBER th {
+  padding: 16px 20px;
+  background-color: #3a3832;
+  background-image: radial-gradient(ellipse at 50% 0%, #5c554b 0%, rgba(58, 56, 50, 0) 70%);
+  color: #efe7d5;
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+}
+.tleLMBER td {
+  padding: 10px 20px;
+  color: #5c554b;
+  font-size: 11px;
+  text-align: center;
+}
+
+/* Grille des fiches membres */
+table.memberlistbox {
+  margin: 0 auto 60px;
+  padding: 0;
+  background: none;
+}
+table.memberlistbox > tbody > tr > td {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+table.memberlistbox #imgLMBER {
+  position: relative;
+  width: 200px;
+  height: auto;
+  overflow: visible;
+  padding-bottom: 14px;
+  background: #fbf9f5;
+  border-radius: 20px;
+  box-shadow: 0 4px 18px rgba(58, 56, 50, 0.12);
+  text-align: center;
+}
+/* Avatar */
+table.memberlistbox .imgLMBER {
+  position: static;
+  width: 200px;
+  height: 260px;
+  overflow: hidden;
+  border-radius: 20px 20px 0 0;
+}
+table.memberlistbox .imgLMBER div img {
+  position: static;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  filter: none;
+}
+/* Pseudo */
+table.memberlistbox .nameLMBER {
+  position: static;
+  width: auto;
+  margin: 0;
+  padding: 14px 10px 6px;
+  background: none !important;
+  font-family: Lora;
+  text-align: center;
+  transform: none;
+}
+table.memberlistbox .nameLMBER a,
+table.memberlistbox .nameLMBER strong {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+table.memberlistbox .nameLMBER a:not(:has(span)) {
+  color: #3a3832 !important;
+}
+/* Infos : messages, inscription, dernière visite, boutons */
+table.memberlistbox .stsLMBER {
+  position: static;
+  height: auto;
+  margin: 0;
+  padding: 0 14px;
+  background: none;
+  color: #93898f !important;
+  font-family: Lora;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-align: center;
+  text-transform: uppercase;
+  opacity: 1;
+}
+table.memberlistbox .stsLMBER > div:not(.btnLMBER) {
+  display: inline-block;
+  width: auto;
+  margin: 0 4px 4px !important;
+  padding: 0;
+  background: none;
+  color: #5c554b;
+}
+table.memberlistbox .stsLMBER span {
+  display: block;
+  margin: 2px 0 8px;
+  padding: 0;
+  border: 0;
+  color: #93898f !important;
+}
+table.memberlistbox .stsLMBER b {
+  display: none; /* "ft. :" */
+}
+table.memberlistbox .btnLMBER {
+  width: auto !important;
+}
+
+/* ---- 9. Téléphone ---- */
+@media (max-width: 800px) {
+  table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > td:is(.row1, .row2, .row3) {
+    padding: 10px;
+  }
+  table.forumline:not(:has(h1.profile-title, .module-title, .LSBJ)) > tbody > tr > :is(th, td) {
+    white-space: normal !important;
+  }
+  /* Listes de sujets : on garde le titre, les derniers messages et la case à cocher */
+  table.search_wrap > tbody > tr > :is(th, td):is(:nth-child(2), :nth-child(4), :nth-child(5), :nth-child(6), :nth-child(7)) {
+    display: none;
+  }
+  .mp_nav > tbody > tr > td {
+    display: block;
+    width: auto !important;
+    text-align: center;
+  }
+  .mp_nav table {
+    margin: 0 auto;
+  }
+  table.memberlistbox > tbody > tr > td {
+    gap: 15px;
+  }
+  table.memberlistbox #imgLMBER,
+  table.memberlistbox .imgLMBER {
+    width: 160px;
+  }
+  table.memberlistbox .imgLMBER {
+    height: 210px;
+  }
+  /* Éléments de Forumactif trop larges pour un téléphone */
+  table.bodylinewidth table[width="955"] {
+    width: 100% !important;
+  }
+  table.bodylinewidth td[nowrap] {
+    white-space: normal !important;
+  }
+  table.bodylinewidth div[style*="min-width: 728px"] {
+    min-width: 0 !important; /* bloc de publicité */
   }
 }
